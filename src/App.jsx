@@ -9,6 +9,7 @@ import Info from './components/Info'
 import Cal from './components/calculate'
 import Keeper from './components/KeeperAppPrj/Keeper'
 import Contacts_Props from './components/level2/props_contact'
+import YtApp from './componentsYT/YtApp'
 
 
 let fname = "S";
@@ -33,14 +34,17 @@ function App() {
   const [count, setCount] = useState(0)
   return (
     // <h1 style={customCss}>Hello Mr. Sdey</h1>    //inline css
-    <div>
-      {/* <Greet />
-      <Photo />
-      <Info fname={fname} lname={lname} luck={luck} currentYear={currentYear} />
-      <Cal /> */}
-      {/* <Keeper /> */}
-      <Contacts_Props/>
-    </div>
+    // <div>
+    //   {/* <Greet />
+    //   <Photo />
+    //   <Info fname={fname} lname={lname} luck={luck} currentYear={currentYear} />
+    //   <Cal /> */}
+    //   {/* <Keeper /> */}
+    //   <Contacts_Props/>
+    // </div>
+    <>
+    <YtApp/>
+    </>
   )
 }
 
